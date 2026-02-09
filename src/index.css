@@ -1,0 +1,51 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f6f8;
+}
+
+.app {
+  text-align: center;
+  padding: 30px;
+}
+
+.search-form {
+  margin-bottom: 20px;
+}
+
+input {
+  padding: 8px;
+  width: 220px;
+}
+
+button {
+  padding: 8px 12px;
+  margin-left: 6px;
+  cursor: pointer;
+}
+
+.card {
+  background: #fff;
+  width: 280px;
+  margin: auto;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.card img {
+  width: 100px;
+  border-radius: 50%;
+}
+
+.error {
+  color: red;
+}
+
+.not-found {
+  color: crimson;
+  font-weight: bold;
+}
